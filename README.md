@@ -2,7 +2,6 @@
 
 A research and experimentation project for identifying potentially rogue or impersonating Wi-Fi access points from captured IEEE 802.11 beacon and probe-response frames. The pipeline combines wireless packet capture, 802.11 information-element feature extraction, preprocessing, and supervised machine learning.
 
-> **Use responsibly:** capture only networks and traffic for which you have explicit authorization. Monitor-mode capture may require elevated privileges and can interrupt the host's network connection.
 
 ## Project workflow
 
