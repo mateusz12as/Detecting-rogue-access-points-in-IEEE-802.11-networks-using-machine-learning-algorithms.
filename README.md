@@ -21,7 +21,6 @@ The extracted features include Extended Capabilities bytes, information-element 
 | `build_training_row.py` | Converts one filtered PCAP into one labeled CSV row. |
 | `ML_and_preprocessing.ipynb` | Cleans, transforms, visualizes, and evaluates the machine-learning data. |
 | `dataset_before.csv` | Raw feature dataset before notebook preprocessing. |
-| `dataset_after.csv` | Processed feature dataset used for model training. |
 
 Labels use `0` for a legitimate/known access point and `1` for a rogue access point.
 
@@ -99,7 +98,6 @@ The notebook expects the raw dataset to be selected when prompted. It then:
 - writes a processed dataset; and
 - evaluates a decision tree and random forest with stratified, nested cross-validation.
 
-When using the checked-in datasets, `dataset_before.csv` corresponds to the raw feature format and `dataset_after.csv` to the processed format.
 
 ## Example results
 
